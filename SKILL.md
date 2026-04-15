@@ -1,6 +1,16 @@
 ---
 name: x-writing-system-skill
-description: Build a research-backed X writing system around a user draft. Use this skill when the user wants rewrite advice grounded in Matt Gray guidelines, their own top posts, topic winners, and trends. Then produce 5 LLM-authored post versions.
+description: "Build a research-backed X (Twitter) writing system around a user draft. Use this skill when the user wants rewrite advice grounded in Matt Gray guidelines, their own top posts, topic winners, and trends. Generates 5 distinct LLM-authored post versions."
+user-invocable: true
+triggers:
+  - rewrite my X post
+  - help me improve this tweet
+  - write better X posts
+  - X writing advice
+  - improve my Twitter draft
+  - generate post versions
+  - X post optimization
+  - rewrite with Matt Gray style
 ---
 
 # X Writing System Skill
